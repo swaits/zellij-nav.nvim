@@ -117,7 +117,7 @@ vim.keymap.set('n', '<C-l>', '<cmd>ZellijNavigateRight<cr>', { desc = 'Move focu
 This plugin only covers the Neovim side of things. To achieve a fully seamless
 workflow, we also need zellij to perform a few tasks.
 
-When an instance of neovim is active, change zellij into lock mode using [zellij-autoloc](https://github.com/fresh2dev/zellij-autolock).
+When an instance of neovim is active, change zellij into lock mode using [zellij-autolock](https://github.com/fresh2dev/zellij-autolock).
 an example section of the config could be
 
 ```
